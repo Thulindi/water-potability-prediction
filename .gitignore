@@ -1,0 +1,19 @@
+# Local data and generated models
+*.csv
+*.zip
+*.joblib
+*.keras
+*.h5
+*.pkl
+# Local environments and caches
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/

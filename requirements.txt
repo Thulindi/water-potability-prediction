@@ -1,0 +1,12 @@
+# Python 3.12
+jupyterlab>=4,<5
+ipykernel>=6,<8
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.2
+scikit-learn==1.6.1
+imbalanced-learn==0.13.0
+matplotlib==3.10.1
+seaborn==0.13.2
+joblib==1.4.2
+tensorflow==2.19.0
